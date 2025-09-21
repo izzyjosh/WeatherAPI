@@ -24,9 +24,14 @@ A simple Weather API built with FastAPI that fetches real-time weather data from
    ```
 
 3. Install requirements
-   ```
+   ```python
    pip install -r requirements.txt
    ```
+   - Start a redis server locally
+   ```
+   redis-server
+   ```
+   - Ensure you have redis installed in your command prompt
 
 4. Get OpenWeatherMap API key and create a place the code below inside a .env file 
    ```
